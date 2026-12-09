@@ -58,6 +58,7 @@ A curated list of high-quality, free, and open-source alternatives to popular pa
 | **[RapidRaw](https://www.getrapidraw.com/)** | Lightweight, fast RAW image processor designed for speed. | Free | Yes | No |
 | **[Affinity Studio](https://www.affinity.studio/)** | Professional photo editing and graphic design suite (Photoshop/Illustrator alternative). | Free | No | Required |
 | **[Photopea](https://www.photopea.com/)** | Advanced browser-based image editor. Supports PSD, XCF, Sketch, XD, and CDR. | Free (Ads) | No | Optional |
+| **[Photo Tool Shed](https://phototoolshed.com/)** | Resize, crop, compress and convert photos locally in a browser. | Free | No | No |
 
 ## Communication
 
